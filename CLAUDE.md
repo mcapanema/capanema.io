@@ -73,7 +73,7 @@ Target **WCAG 2.1 AA** in both themes (4.5:1 text contrast, keyboard-operable, v
 
 - **GitHub remote**: `git@github.com:mcapanema/capanema.io.git`
 - **Vercel project**: `mcapanemas-projects/mcapanema.io`
-- **Production URL**: https://mcapanemaio.vercel.app
+- **Production URL**: https://capanema.io
 - Every push to `main` triggers an automatic production deployment on Vercel.
 
 ## Git workflow
